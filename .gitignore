@@ -1,0 +1,49 @@
+# ============================================
+# .gitignore - Archivos a ignorar en git
+# ============================================
+
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+#Documentación generada
+*.txt
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Uploads (imágenes de productos en local)
+uploads/
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# Temporal
+tmp/
+temp/
